@@ -1,8 +1,6 @@
 name: Daily Macro Digest
 
 on:
-  schedule:
-    - cron: '50 0 * * *'   # 每天 UTC 00:50（Shanghai 早上 08:50）
   workflow_dispatch:
 
 permissions:
